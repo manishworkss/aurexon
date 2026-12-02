@@ -11,12 +11,13 @@ export function JsonLdSchema() {
       '@graph': [
         {
           '@type': 'Organization',
-          '@id': 'https://aurexontech.com/#organization',
+          '@id': 'https://www.aurexon.tech/#organization',
           name: 'Aurexon Technologies',
           description:
             'Revenue & Operations Engineering platform unifying Paid Acquisition, Custom Web Engineering, and ERP Automation.',
-          url: 'https://aurexontech.com',
-          logo: 'https://aurexontech.com/favicon.svg',
+          url: 'https://www.aurexon.tech',
+          logo: 'https://www.aurexon.tech/icon.png',
+          image: 'https://www.aurexon.tech/og-image.jpg',
           areaServed: offices.map((office) => office.country),
           location: offices.map((office) => ({
             '@type': 'Place',
@@ -25,7 +26,7 @@ export function JsonLdSchema() {
         },
         {
           '@type': 'FAQPage',
-          '@id': 'https://aurexontech.com/#faq',
+          '@id': 'https://www.aurexon.tech/#faq',
           mainEntity: faqs.map((faq) => ({
             '@type': 'Question',
             name: faq.question,

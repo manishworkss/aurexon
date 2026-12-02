@@ -1,0 +1,22 @@
+{
+  "name": "Aurexon Technologies",
+  "short_name": "AUREXON",
+  "description": "BUILD · INNOVATE · GROW — Revenue & Operations Engineering",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050506",
+  "theme_color": "#050506",
+  "icons": [
+    {
+      "src": "/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

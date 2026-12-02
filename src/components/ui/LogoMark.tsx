@@ -9,8 +9,8 @@ interface LogoMarkProps {
 
 /**
  * Official Aurexon Brand Mark & Wordmark Lockup:
- * - Precision collinear crossbar-free "A" sliced cleanly along the orbital swoosh path
- * - Sweeping tapered bronze-to-champagne crescent swoosh + upper hairline orbit + 4-point starlight flare
+ * - Precision collinear crossbar-free "A" sliced cleanly above and below the orbital swoosh
+ * - Sweeping tapered bronze-to-champagne crescent swoosh + fine orbital ring + 4-point starlight flare
  * - Wide geometric "Λ U R E X O N" wordmark with 3-bar metallic Champagne Gold "E"
  * - Sub-tagline "BUILD · INNOVATE · GROW"
  */
@@ -44,41 +44,41 @@ export function LogoMark({
         <defs>
           <linearGradient
             id={pearlGradId}
-            x1="29"
-            y1="10"
-            x2="63"
-            y2="50"
+            x1="30"
+            y1="12"
+            x2="60"
+            y2="48"
             gradientUnits="userSpaceOnUse"
           >
             <stop offset="0%" stopColor="#FFF8EE" />
-            <stop offset="55%" stopColor="#F5F2ED" />
-            <stop offset="100%" stopColor="#DEC2A1" />
+            <stop offset="60%" stopColor="#F5F2ED" />
+            <stop offset="100%" stopColor="#E6CCB0" />
           </linearGradient>
 
           <linearGradient
             id={rightLegGradId}
-            x1="57"
-            y1="40"
-            x2="81"
+            x1="56"
+            y1="45"
+            x2="80"
             y2="75"
             gradientUnits="userSpaceOnUse"
           >
             <stop offset="0%" stopColor="#B8895A" />
-            <stop offset="50%" stopColor="#EBD2B4" />
+            <stop offset="48%" stopColor="#E8CEAF" />
             <stop offset="100%" stopColor="#FFF8EE" />
           </linearGradient>
 
           <linearGradient
             id={swooshGradId}
             x1="15"
-            y1="69"
-            x2="87"
-            y2="21"
+            y1="70"
+            x2="85"
+            y2="25"
             gradientUnits="userSpaceOnUse"
           >
             <stop offset="0%" stopColor="#B8895A" />
-            <stop offset="45%" stopColor="#E5C39C" />
-            <stop offset="85%" stopColor="#F8E4C8" />
+            <stop offset="48%" stopColor="#E5C39C" />
+            <stop offset="86%" stopColor="#F7E3C6" />
             <stop offset="100%" stopColor="#FFF8EE" />
           </linearGradient>
 
@@ -88,73 +88,77 @@ export function LogoMark({
             cy="0"
             r="1"
             gradientUnits="userSpaceOnUse"
-            gradientTransform="translate(86 21.5) scale(11)"
+            gradientTransform="translate(84.5 24.5) scale(11)"
           >
-            <stop offset="0%" stopColor="#FFF8EE" stopOpacity="0.95" />
-            <stop offset="40%" stopColor="#E5C39C" stopOpacity="0.45" />
+            <stop offset="0%" stopColor="#FFF8EE" stopOpacity="0.9" />
+            <stop offset="32%" stopColor="#E5C39C" stopOpacity="0.32" />
+            <stop offset="72%" stopColor="#E5C39C" stopOpacity="0.06" />
             <stop offset="100%" stopColor="#E5C39C" stopOpacity="0" />
           </radialGradient>
 
           {appIconFrame ? (
             <linearGradient
               id={rimGradId}
-              x1="6"
-              y1="94"
-              x2="94"
-              y2="6"
+              x1="8"
+              y1="92"
+              x2="92"
+              y2="8"
               gradientUnits="userSpaceOnUse"
             >
-              <stop offset="0%" stopColor="#E5C39C" stopOpacity="0.88" />
-              <stop offset="38%" stopColor="#B8895A" stopOpacity="0.35" />
-              <stop offset="100%" stopColor="#E5C39C" stopOpacity="0.12" />
+              <stop offset="0%" stopColor="#E5C39C" stopOpacity="0.92" />
+              <stop offset="38%" stopColor="#B8895A" stopOpacity="0.38" />
+              <stop offset="100%" stopColor="#E5C39C" stopOpacity="0.14" />
             </linearGradient>
           ) : null}
         </defs>
 
         {appIconFrame ? (
-          <rect
-            x="2"
-            y="2"
-            width="96"
-            height="96"
-            rx="22"
-            fill="#050506"
-            stroke={`url(#${rimGradId})`}
-            strokeWidth="1.5"
-          />
+          <g>
+            <rect width="100" height="100" rx="22" fill="#050506" />
+            <rect
+              x="2"
+              y="2"
+              width="96"
+              height="96"
+              rx="20"
+              fill="#050506"
+              stroke={`url(#${rimGradId})`}
+              strokeWidth="1.6"
+            />
+          </g>
         ) : null}
 
-        <g transform={appIconFrame ? 'translate(0, 6)' : undefined}>
+        <g transform={appIconFrame ? 'translate(0, 5)' : undefined}>
           {/* Fine orbital hairline ring behind the A */}
           <path
             d="M27.5 52C32 33.5 46 17.5 66.5 16"
-            stroke="rgba(229, 195, 156, 0.24)"
-            strokeWidth="0.9"
+            stroke="rgba(229, 195, 156, 0.22)"
+            strokeWidth="0.65"
             strokeLinecap="round"
           />
 
-          {/* Upper A arch + left diagonal leg (collinear, cleanly terminated above swoosh) */}
+          {/* Upper A arch + left diagonal leg (cleanly cut above swoosh) */}
           <path
-            d="M47.6 12.1C48.9 9.8 51.9 9.8 53.2 12.1L62.5 31.5C59.8 33.2 57.1 35.1 54.4 37.3L50.8 24.4C50.4 23.1 48.6 23.1 48.0 24.3L38.6 45.2C35.2 46.8 32.1 48.4 29.4 50.1L47.6 12.1Z"
+            d="M47.6 12.1C48.9 9.8 51.9 9.8 53.2 12.1L61.4 29.3C58.8 31.1 56.2 33.0 53.6 35.1L50.8 24.4C50.4 23.1 48.6 23.1 48.0 24.3L38.4 45.5C35.1 47.0 32.0 48.6 29.4 50.2L47.6 12.1Z"
             fill={`url(#${pearlGradId})`}
           />
 
-          {/* Lower-right flared A leg (collinear below the swoosh gap) */}
+          {/* Lower-right flared A leg with crisp dark gap below swoosh */}
           <path
-            d="M56.4 45.8C59.4 43.7 62.4 41.7 65.4 39.9L80.6 71.7C81.5 73.6 80.1 75.8 78.0 75.8H70.4C68.6 75.8 67.0 74.7 66.2 73.1L56.4 45.8Z"
+            d="M58.4 49.6C61.3 47.6 64.2 45.7 67.2 44.0L79.6 70.9C80.5 72.7 82.0 74.1 83.6 74.8L69.6 74.8C67.9 74.8 66.4 73.8 65.7 72.2L58.4 49.6Z"
             fill={`url(#${rightLegGradId})`}
           />
 
-          {/* Sweeping orbital crescent swoosh passing diagonally across the negative-space gap */}
+          {/* Sweeping orbital crescent swoosh */}
           <path
-            d="M24.2 56.2C17.8 61.1 14.5 65.5 16.2 68.5C18.4 72.3 28.8 69.3 43.2 60.1C57.6 50.9 73.2 36.6 85.8 21.8C72.4 34.4 56.4 46.7 41.6 55.2C29.1 62.3 20.8 64.7 19.7 62.7C19.1 61.5 20.9 59.0 24.2 56.2Z"
+            d="M24.2 56.2C17.8 61.1 14.5 65.5 16.2 68.5C18.4 72.3 28.8 69.3 43.2 60.1C57.6 50.9 72.6 37.5 84.5 24.5C71.5 36.2 56.0 47.4 41.6 55.5C29.1 62.5 20.8 64.7 19.7 62.7C19.1 61.5 20.9 59.0 24.2 56.2Z"
             fill={`url(#${swooshGradId})`}
           />
 
-          {/* Specular starlight halo & sharp 4-point flare */}
-          <circle cx="86" cy="21.5" r="10.5" fill={`url(#${starGlowId})`} />
+          {/* Delicate pinpoint 4-point starlight flare & halo */}
+          <circle cx="84.5" cy="24.5" r="11" fill={`url(#${starGlowId})`} />
           <path
-            d="M86 13.2L87.4 20.1L94.3 21.5L87.4 22.9L86 29.8L84.6 22.9L77.7 21.5L84.6 20.1L86 13.2Z"
+            d="M84.5 19.6L85.3 23.7L89.4 24.5L85.3 25.3L84.5 29.4L83.7 25.3L79.6 24.5L83.7 23.7L84.5 19.6Z"
             fill="#FFF8EE"
           />
         </g>
