@@ -107,36 +107,13 @@
       "tags": ["Next.js", "React", "Package Builder"]
     },
     {
-      "id": "mtadmc-travel",
-      "title": "MTA Destination Management",
-      "category": "wordpress",
-      "categoryLabel": "Corporate Portal",
-      "domain": "mtadmc.com",
-      "image": "/experience/mtadmc_scroll.webp",
-      "live": "https://mtadmc.com",
-      "metric": "Under 1.4s Load Time",
-      "tags": ["WordPress", "Custom Theme", "Yoast SEO"],
-      "featuredSeo": true
-    },
-    {
-      "id": "property-hub-sydney",
-      "title": "Property Hub Sydney",
-      "category": "wordpress",
-      "categoryLabel": "Real Estate Marketplace",
-      "domain": "propertyhubsydney.com.au",
-      "image": "/experience/property_hub_scroll.webp",
-      "live": "https://propertyhubsydney.com.au",
-      "metric": "+35% Lead Inquiries",
-      "tags": ["WordPress", "Elementor Pro", "Lead Funnel"]
-    },
-    {
       "id": "seo-audit-suite",
       "title": "100/100 Core Web Vitals & PageSpeed Suite",
       "category": "seo",
       "categoryLabel": "SEO Engineering",
       "domain": "pagespeed.web.dev",
       "image": "/experience/seo_performance_scroll.webp",
-      "live": "https://mtadmc.com",
+      "live": "https://pagespeed.web.dev/",
       "metric": "99/100 PageSpeed & SEO",
       "tags": ["Core Web Vitals", "0.5s FCP", "0.9s LCP"]
     }

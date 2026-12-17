@@ -75,26 +75,10 @@
 * **Metric:** +40% Fast Checkout
 * **Stack:** Next.js, React, Package Builder
 
-### 7. MTA Destination Management
-* **Category:** Corporate Portal
-* **Domain:** `mtadmc.com`
-* **Live Link:** [https://mtadmc.com](https://mtadmc.com)
-* **Asset:** `/experience/mtadmc_scroll.webp`
-* **Metric:** Under 1.4s Load Time
-* **Stack:** WordPress, Custom Theme, Yoast SEO (Featured SEO)
-
-### 8. Property Hub Sydney
-* **Category:** Real Estate Marketplace
-* **Domain:** `propertyhubsydney.com.au`
-* **Live Link:** [https://propertyhubsydney.com.au](https://propertyhubsydney.com.au)
-* **Asset:** `/experience/property_hub_scroll.webp`
-* **Metric:** +35% Lead Inquiries
-* **Stack:** WordPress, Elementor Pro, Lead Funnel
-
-### 9. 100/100 Core Web Vitals & PageSpeed Suite
+### 7. 100/100 Core Web Vitals & PageSpeed Suite
 * **Category:** SEO Engineering
 * **Domain:** `pagespeed.web.dev`
-* **Live Link:** [https://mtadmc.com](https://mtadmc.com)
+* **Live Link:** [https://pagespeed.web.dev/](https://pagespeed.web.dev/)
 * **Asset:** `/experience/seo_performance_scroll.webp`
 * **Metric:** 99/100 PageSpeed & SEO
 * **Stack:** Core Web Vitals, 0.5s FCP, 0.9s LCP
